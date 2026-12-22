@@ -1,0 +1,21 @@
+body {
+    background: #79799d
+}
+
+#file {
+    display: block;
+    margin: 20px auto;
+    border-radius: 20px;
+}
+
+#audio {
+    display: block;
+    margin: 20px auto;
+    border-radius: 20px;
+}
+
+#canvas {
+    display: block;
+    margin: 20px auto;
+    border-radius: 20px;
+}
